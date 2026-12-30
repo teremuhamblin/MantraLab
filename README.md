@@ -212,3 +212,21 @@ winget install --id Brave.Brave --silent --accept-package-agreements --accept-so
 >Architecture militaire
 
 ---
+
+
+---
+
+## 🎖️ Écosystème Défense
+
+Ce dépôt fait partie de l’écosystème défense de **teremuhamblin**, articulé autour de [WebERA](https://github.com/teremuhamblin/WebERA) — voir aussi [docs/ECOSYSTEME-DEFENSE.md](https://github.com/teremuhamblin/WebERA/blob/main/docs/ECOSYSTEME-DEFENSE.md).
+
+- 🛡️ [WebERA](https://github.com/teremuhamblin/WebERA) — cyberdéfense moderne : prévenir, détecter, répondre
+- 🎯 [LTactic](https://github.com/teremuhamblin/LTactic)
+- 🧠 [MantraLab](https://github.com/teremuhamblin/MantraLab)
+- 🐆 [ServalFR](https://github.com/teremuhamblin/ServalFR)
+- 🔵 [BLUETeam](https://github.com/teremuhamblin/BLUETeam)
+- 🚀 [VLX-16S](https://github.com/teremuhamblin/VLX-16S)
+- 🛰️ [TRPP13](https://github.com/teremuhamblin/TRPP13)
+- 🏛️ [LegionUHD](https://github.com/teremuhamblin/LegionUHD)
+- ⚙️ [VxWorks](https://github.com/teremuhamblin/VxWorks)
+- 🔐 [zero-trust](https://github.com/teremuhamblin/zero-trust)
