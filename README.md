@@ -1,3 +1,5 @@
+![MantraLab](assets/banner.svg)
+
 ###### README.md >> markdown
 ###### ✅ Version stable
 ###### 🛡️ Recherche Tactique
